@@ -7,7 +7,7 @@
       name="description"
       content="Portfolio of Jongho Lee, a spatial audio and sound researcher exploring auditory perception and interaction-responsive AI sound generation in XR."
     />
-    <meta name="theme-color" content="#050505" />
+    <meta name="theme-color" content="#f9f7f5" />
     <meta property="og:title" content="Jongho Lee — Spatial Audio &amp; Sound Researcher" />
     <meta property="og:description" content="Research, publications, and music by Jongho Lee." />
     <meta property="og:type" content="website" />
@@ -15,8 +15,8 @@
     <title>Jongho Lee — Spatial Audio &amp; Sound Researcher</title>
     <link rel="canonical" href="https://jonghojosephlee.github.io/" />
     <link rel="icon" href="https://avatars.githubusercontent.com/u/91815996?v=4" />
-    <link rel="stylesheet" href="./styles.css?v=24" />
-    <script src="./script.js?v=15" defer></script>
+    <link rel="stylesheet" href="./styles.css?v=26" />
+    <script src="./script.js?v=16" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -24,7 +24,7 @@
     <main class="portfolio" id="main">
       <header class="site-header">
         <a class="identity" href="#main" aria-label="Jongho Lee, home">
-          <strong>Jongho Lee</strong>
+          <strong>Jongho Lee<span aria-hidden="true">.</span></strong>
           <span>Spatial Audio &amp; Sound Researcher</span>
         </a>
 
@@ -48,63 +48,54 @@
       <section class="stage" aria-labelledby="page-title">
         <section class="profile-column">
           <div class="intro-block">
-            <p class="eyebrow">Hi, I’m Jongho.</p>
-            <h1 id="page-title">
-              Spatial Audio<br class="desktop-title-break" />
-              <em>&amp; Sound</em><br class="desktop-title-break" />
-              Researcher
-            </h1>
+            <p class="eyebrow">Ph.D. student · AIRIS Lab, KAIST</p>
+            <h1 id="page-title">Jongho Lee</h1>
+            <p class="role-title">Spatial Audio <em>&amp;</em> Sound Researcher</p>
           </div>
 
           <div class="mobile-dj-art" aria-hidden="true">
             <img src="./assets/dj-sketch.png" alt="" />
           </div>
 
-          <details class="skills-block profile-detail" data-mobile-detail open>
-            <summary class="profile-detail-summary">
-              <span class="section-label" id="skills-title">Skills</span>
-              <span class="detail-toggle" aria-hidden="true"></span>
-            </summary>
-            <ul class="skills-list">
-              <li>Unity 3D</li>
-              <li>Wwise</li>
-              <li>Python</li>
-              <li>R</li>
-              <li>Music Production</li>
-              <li>Spatial Audio Mixing</li>
-              <li>Audio AI</li>
-            </ul>
-          </details>
-
           <section class="about-block" aria-labelledby="about-title">
             <p class="section-label" id="about-title">About</p>
-            <p class="about-copy about-copy-desktop">
-              Hi! I’m a Ph.D. student at
-              <a href="https://airislab.kaist.ac.kr/" target="_blank" rel="noreferrer">AIRIS Lab, KAIST</a>.
-              My research explores auditory perception and sound expectations in XR, especially how
-              virtual and meta-objects should sound as people interact with them. I’m interested in
-              spatial audio and AI-based sound generation, with a recent focus on creating sound
-              behaviors that respond to object properties, user actions, and changing virtual contexts.
-            </p>
-            <p class="about-copy about-copy-mobile">
+            <p class="about-copy">
               I’m a Ph.D. student at
               <a href="https://airislab.kaist.ac.kr/" target="_blank" rel="noreferrer">AIRIS Lab, KAIST</a>.
-              My research explores how AI can generate sounds for virtual and meta-objects that
-              respond to user interaction in XR.
+              My research explores how auditory expectations shape interaction with virtual and
+              meta-objects, and how AI can generate sound behaviors that respond to object properties,
+              user actions, and changing XR contexts.
             </p>
           </section>
 
-          <details class="keywords-block profile-detail" data-mobile-detail open>
+          <details class="research-skills-block profile-detail" data-mobile-detail open>
             <summary class="profile-detail-summary">
-              <span class="section-label" id="research-title">Research Keywords</span>
+              <span class="section-label" id="research-title">Research &amp; Skills</span>
               <span class="detail-toggle" aria-hidden="true"></span>
             </summary>
-            <ul class="research-keywords">
-              <li>Psychoacoustics</li>
-              <li>Auditory Perception in XR</li>
-              <li>Spatial Audio in XR</li>
-              <li>AI Timbre Generation</li>
-            </ul>
+            <div class="profile-facts">
+              <section aria-labelledby="keywords-title">
+                <p class="fact-label" id="keywords-title">Research Keywords</p>
+                <ul class="research-keywords">
+                  <li>Psychoacoustics</li>
+                  <li>Auditory Perception in XR</li>
+                  <li>Spatial Audio in XR</li>
+                  <li>AI Timbre Generation</li>
+                </ul>
+              </section>
+              <section aria-labelledby="skills-title">
+                <p class="fact-label" id="skills-title">Skills</p>
+                <ul class="skills-list">
+                  <li>Unity 3D</li>
+                  <li>Wwise</li>
+                  <li>Python</li>
+                  <li>R</li>
+                  <li>Music Production</li>
+                  <li>Spatial Audio Mixing</li>
+                  <li>Audio AI</li>
+                </ul>
+              </section>
+            </div>
           </details>
 
           <nav class="work-index" aria-label="Selected work">
@@ -136,6 +127,20 @@
               <small>Originals · Remixes · Mixes</small>
               <i aria-hidden="true">↗</i>
             </button>
+            <button
+              class="work-link"
+              id="project-tab-03"
+              type="button"
+              data-panel-trigger
+              aria-controls="project-panel-03"
+              aria-expanded="false"
+              aria-haspopup="dialog"
+            >
+              <span>03</span>
+              <strong>CV</strong>
+              <small>Profile · Links · Contact</small>
+              <i aria-hidden="true">↗</i>
+            </button>
           </nav>
         </section>
 
@@ -150,7 +155,7 @@
           <section class="music-surface">
             <header class="music-heading">
               <div>
-                <p class="section-label">Music produced as</p>
+                <p class="section-label">SoundCloud</p>
                 <h2 id="music-title">Butterfly Zone</h2>
               </div>
               <a
@@ -159,20 +164,8 @@
                 target="_blank"
                 rel="noreferrer"
                 aria-label="Open Butterfly Zone on SoundCloud in a new tab"
-              >Full profile ↗</a>
-              <a
-                class="next-track-short"
-                href="https://soundcloud.com/butterflybass/butterfly-zone-x-loxxey-bass-distortion"
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Play the next track, Bass Distortion, on SoundCloud"
-              >Next · Bass Distortion</a>
+              >All tracks ↗</a>
             </header>
-            <div class="queue-preview" aria-label="Next tracks">
-              <span>Up next</span>
-              <a href="https://soundcloud.com/butterflybass/butterfly-zone-x-loxxey-bass-distortion" target="_blank" rel="noreferrer">Bass Distortion</a>
-              <a href="https://soundcloud.com/butterflybass/butterfly-zone-x-lagnaf-ghostmode" target="_blank" rel="noreferrer">Ghostmode</a>
-            </div>
             <iframe
               class="soundcloud-frame"
               title="Butterfly Zone public tracks on SoundCloud"
@@ -181,7 +174,7 @@
               scrolling="no"
               frameborder="no"
               allow="autoplay; encrypted-media"
-              src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F768979810&amp;color=%236670ff&amp;auto_play=false&amp;hide_related=true&amp;show_artwork=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
+              src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F768979810&amp;color=%23315ee7&amp;auto_play=false&amp;hide_related=true&amp;show_artwork=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
             ></iframe>
           </section>
         </section>
@@ -398,7 +391,7 @@
               scrolling="no"
               frameborder="no"
               allow="autoplay; encrypted-media"
-              data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F768979810&amp;color=%236670ff&amp;auto_play=false&amp;hide_related=true&amp;show_artwork=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
+              data-src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F768979810&amp;color=%23315ee7&amp;auto_play=false&amp;hide_related=true&amp;show_artwork=false&amp;show_comments=false&amp;show_user=false&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false"
             ></iframe>
           </article>
 
